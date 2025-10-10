@@ -25,8 +25,7 @@ gsap.registerPlugin(ScrollTrigger);
 const navRef = ref(null);
 
 onMounted(() => {
-  if (!navRef.value) return;
-
+    if (!navRef.value) return;
   const navTweeen = gsap.timeline({
     scrollTrigger: {
       trigger: "nav",

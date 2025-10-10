@@ -8,7 +8,7 @@
 
 @font-face {
     font-family: 'Modern Negra';
-    src: url("/mixmotion/public/fonts/Modern\ Negra\ Demo.ttf") format("truetype");
+    src: url("../public/fonts/Modern_Negra_Demo.ttf") format("truetype");
 }
 
 @theme {
