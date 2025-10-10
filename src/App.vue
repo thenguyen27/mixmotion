@@ -19,5 +19,11 @@ import About from "./components/About.vue";
 import Art from "./components/Art.vue";
 import Menu from "./components/Menu.vue";
 import Contact from "./components/Contact.vue";
+import { onMounted } from "vue";
+
+onMounted(() => {
+  window.addEventListener('wheel', e => e.preventDefault(), { passive: false });
+});
+
 </script>
 <style scoped></style>
