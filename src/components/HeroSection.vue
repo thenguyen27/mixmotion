@@ -2,14 +2,14 @@
   <section id="hero" class="noisy">
     <h1 class="title">MOJITO</h1>
     <img
-      src="/public//images/hero-left-leaf.png"
+      src="//images/hero-left-leaf.png"
       alt="left leaf"
       srcset=""
       class="left-leaf"
     />
 
     <img
-      src="/public//images/hero-right-leaf.png"
+      src="//images/hero-right-leaf.png"
       alt="right leaf"
       srcset=""
       class="right-leaf"
@@ -27,9 +27,8 @@
 
         <div class="view-cocktails">
           <p>
-            Every cocktail on our menu is a blend of premium ingredients,
-            creative flair, and timeless recipes — designed to delight your
-            senses.
+            Each cocktail is crafted with fresh ingredients and vibrant
+            creativity, bringing a touch of nature to your glass.
           </p>
           <a href="#cocktails">View Cocktails</a>
         </div>
@@ -38,7 +37,7 @@
   </section>
   <div class="video absolute inset-0">
     <video ref="videoRef" muted playsInline preload="auto">
-      <source src="/public/videos/output.mp4" type="video/mp4" />
+      <source src="/videos/output.mp4" type="video/mp4" />
     </video>
   </div>
 </template>
@@ -56,7 +55,7 @@ const heroRef = ref(null);
 const videoRef = ref(null);
 
 onMounted(async () => {
-    await nextTick();
+  await nextTick();
   const heroSplit = new SplitText(".title", { type: "chars, words" });
   const paragraphSplit = new SplitText(".subtitle", { type: "lines" });
 
@@ -118,7 +117,7 @@ onMounted(async () => {
       pin: true,
     },
   });
-// if (!videoRef.value) return;
+  // if (!videoRef.value) return;
   videoRef.value.onloadedmetadata = () => {
     tl.to(videoRef.value, {
       currentTime: videoRef.value.duration,

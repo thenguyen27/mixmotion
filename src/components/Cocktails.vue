@@ -1,13 +1,13 @@
 <template>
   <section id="cocktails" class="noisy">
     <img
-      src="/public/images/cocktail-left-leaf.png"
+      src="/images/cocktail-left-leaf.png"
       alt="left-leaf"
       id="c-left-leaf"
       srcset=""
     />
     <img
-      src="/public/images/cocktail-right-leaf.png"
+      src="/images/cocktail-right-leaf.png"
       alt="right-leaf"
       id="c-right-leaf"
       srcset=""

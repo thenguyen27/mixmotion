@@ -1,15 +1,23 @@
 const navLinks = [
  {
+	id: "hero",
+	title: "Home",
+ },
+ {
 	id: "cocktails",
-	title: "Cocktails",
+	title: "Best sellers",
  },
  {
 	id: "about",
 	title: "About Us",
  },
  {
-	id: "work",
+	id: "art",
 	title: "The Art",
+ },
+ {
+	id: "menu",
+	title: "Menu",
  },
  {
 	id: "contact",
@@ -18,58 +26,59 @@ const navLinks = [
 ];
 
 const cocktailLists = [
- {
-	name: "Chapel Hill Shiraz",
-	country: "AU",
-	detail: "Battle",
-	price: "$10",
- },
- {
-	name: "Caten Malbee",
-	country: "AU",
-	detail: "Battle",
-	price: "$49",
- },
- {
-	name: "Rhino Pale Ale",
-	country: "CA",
-	detail: "750 ml",
-	price: "$20",
- },
- {
-	name: "Irish Guinness",
-	country: "IE",
-	detail: "600 ml",
-	price: "$29",
- },
+  {
+    name: "Chapel Hill Shiraz",
+    country: "AU",
+    detail: "Bottle",
+    price: "250.000đ",
+  },
+  {
+    name: "Caten Malbee",
+    country: "AU",
+    detail: "Bottle",
+    price: "1.200.000đ",
+  },
+  {
+    name: "Rhino Pale Ale",
+    country: "CA",
+    detail: "750 ml",
+    price: "480.000đ",
+  },
+  {
+    name: "Irish Guinness",
+    country: "IE",
+    detail: "600 ml",
+    price: "700.000đ",
+  },
 ];
 
 const mockTailLists = [
- {
-	name: "Tropical Bloom",
-	country: "US",
-	detail: "Battle",
-	price: "$10",
- },
- {
-	name: "Passionfruit Mint",
-	country: "US",
-	detail: "Battle",
-	price: "$49",
- },
- {
-	name: "Citrus Glow",
-	country: "CA",
-	detail: "750 ml",
-	price: "$20",
- },
- {
-	name: "Lavender Fizz",
-	country: "IE",
-	detail: "600 ml",
-	price: "$29",
- },
+  {
+    name: "Tropical Bloom",
+    country: "US",
+    detail: "Glass",
+    price: "250.000đ",
+  },
+  {
+    name: "Passionfruit Mint",
+    country: "US",
+    detail: "Glass",
+    price: "1.200.000đ",
+  },
+  {
+    name: "Citrus Glow",
+    country: "CA",
+    detail: "750 ml",
+    price: "480.000đ",
+  },
+  {
+    name: "Lavender Fizz",
+    country: "IE",
+    detail: "600 ml",
+    price: "700.000đ",
+  },
 ];
+
 
 const profileLists = [
  {
@@ -101,12 +110,12 @@ const goodLists = [
 ];
 
 const storeInfo = {
- heading: "Where to Find Us",
- address: "456, Raq Blvd. #404, Los Angeles, CA 90210",
- contact: {
-	phone: "(555) 987-6543",
-	email: "hello@jsmcocktail.com",
- },
+  heading: "Our Location",
+  address: "456 Nguyen Hue Street, District 1, Ho Chi Minh City, Vietnam",
+  contact: {
+    phone: "+84 912 345 678",
+    email: "t.thenguyen27@gmail.com",
+  },
 };
 
 const openingHours = [

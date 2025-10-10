@@ -25,17 +25,17 @@
     <div class="top-grid">
       <div class="md:col-span-3">
         <div class="noisy">
-          <img src="/public/images/abt1.png" alt="grid-img-1" />
+          <img src="/images/abt1.png" alt="grid-img-1" />
         </div>
       </div>
       <div class="md:col-span-6">
         <div class="noisy">
-          <img src="/public/images/abt2.png" alt="grid-img-2" />
+          <img src="/images/abt2.png" alt="grid-img-2" />
         </div>
       </div>
       <div class="md:col-span-3">
         <div class="noisy">
-          <img src="/public/images/abt5.png" alt="grid-img-5" />
+          <img src="/images/abt5.png" alt="grid-img-5" />
         </div>
       </div>
     </div>
@@ -43,12 +43,12 @@
     <div class="bottom-grid">
       <div class="md:col-span-8">
         <div class="noisy">
-          <img src="/public/images/abt3.png" alt="grid-img-3" />
+          <img src="/images/abt3.png" alt="grid-img-3" />
         </div>
       </div>
       <div class="md:col-span-4">
         <div class="noisy">
-          <img src="/public/images/abt4.png" alt="grid-img-4" />
+          <img src="/images/abt4.png" alt="grid-img-4" />
         </div>
       </div>
     </div>

@@ -2,13 +2,9 @@
 
 @import "tailwindcss";
 
-@utility flex-center {
-    @apply flex justify-center items-center;
-}
-
 @font-face {
     font-family: 'Modern Negra';
-    src: url("../public/fonts/Modern_Negra_Demo.ttf") format("truetype");
+    src: url("../fonts/Modern_Negra_Demo.ttf") format("truetype");
 }
 
 @theme {
