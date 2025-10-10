@@ -1,13 +1,15 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-</script>
-
 <template>
-  <div>
+  <div id="app">
+    <main>
+      <NavBar></NavBar>
+      <HeroSection></HeroSection>
 
+      <div class="h-dvh bg-back"></div>
+    </main>
   </div>
 </template>
-
-<style scoped>
-
-</style>
+<script setup>
+import NavBar from "./components/NavBar.vue";
+import HeroSection from "./components/HeroSection.vue";
+</script>
+<style scoped></style>
